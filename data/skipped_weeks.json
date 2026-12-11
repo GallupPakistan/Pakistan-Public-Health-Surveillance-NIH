@@ -108,5 +108,10 @@
     "last_try": "2026-12-10",
     "reason": "Balochistan Dog/Animal Bite (Rabies): districts add to 71 but Total row says 87",
     "tries": 8
+  },
+  "2026-45": {
+    "last_try": "2026-12-11",
+    "reason": "no district-wise tables found",
+    "tries": 1
   }
 }
